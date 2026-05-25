@@ -1,0 +1,25 @@
+[project]
+name = "maibot-tg-adapter"
+version = "0.2.0"
+description = "Telegram protocol adapter for MaiBot"
+requires-python = ">=3.10"
+dependencies = [
+    "aiohttp>=3.12",
+    "maim-message>=0.6.0",
+    "tomli>=2.0; python_version < '3.11'",
+]
+
+[project.scripts]
+maibot-tg = "main:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W"]
+ignore = ["E501"]
